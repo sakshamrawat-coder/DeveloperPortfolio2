@@ -1,0 +1,55 @@
+=== ls -la ~ ===
+total 48
+drwxr-x--- 6 saksham_rawat saksham_rawat 4096 Nov 28 07:48 .
+drwxr-xr-x 3 root          root          4096 Oct  2 06:53 ..
+-rw------- 1 saksham_rawat saksham_rawat 2588 Nov 19 08:57 .bash_history
+-rw-r--r-- 1 saksham_rawat saksham_rawat  220 Oct  2 06:53 .bash_logout
+-rw-r--r-- 1 saksham_rawat saksham_rawat 3771 Oct  2 06:53 .bashrc
+drwxr-x--- 4 saksham_rawat saksham_rawat 4096 Oct  2 06:54 .cache
+drwxr-x--- 4 saksham_rawat saksham_rawat 4096 Oct  3 14:45 .config
+-rw-r--r-- 1 saksham_rawat saksham_rawat   64 Nov 28 07:40 .gitconfig
+-rw------- 1 saksham_rawat saksham_rawat   28 Oct 23 06:04 .lesshst
+-rw-rw-r-- 1 saksham_rawat saksham_rawat    0 Nov 28 03:43 .motd_shown
+-rw-r--r-- 1 saksham_rawat saksham_rawat  807 Oct  2 06:53 .profile
+drwxr-xr-x 8 saksham_rawat saksham_rawat 4096 Nov 28 07:48 DeveloperPortfolio2
+drwxr-xr-x 3 saksham_rawat saksham_rawat 4096 Oct  3 14:27 cse103_lab
+
+=== ps aux | head -10 ===
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24192 15412 ?        Ss   07:30   0:01 /sbin/init
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  07:30   0:00 /init
+root           3  0.0  0.0   3680  2224 hvc0     S+   07:30   0:00 init-watcher
+root           8  0.0  0.0   3820  2292 hvc0     Sl+  07:30   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          48  0.0  0.3  58840 25116 ?        S<s  07:30   0:00 /usr/lib/systemd/systemd-journald
+systemd+      68  0.0  0.1  22416 14436 ?        Ss   07:30   0:00 /usr/lib/systemd/systemd-resolved
+root          90  0.0  0.1  34836 12080 ?        Ss   07:30   0:00 /usr/lib/systemd/systemd-udevd
+root         113  0.0  0.0   2888  1952 ?        Ss   07:30   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         114  0.0  0.0   4472  3056 ?        Ss   07:30   0:00 /usr/sbin/cron -f -P
+
+=== df -h ===
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.8G     0  3.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.8G  4.0K  3.8G   1% /mnt/wsl
+drivers         320G  256G   64G  80% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.4G  955G   1% /
+none            3.8G   36K  3.8G   1% /mnt/wslg
+none            3.8G     0  3.8G   0% /usr/lib/wsl/lib
+rootfs          3.8G  3.4M  3.8G   1% /init
+none            3.8G  536K  3.8G   1% /run
+none            3.8G     0  3.8G   0% /run/lock
+none            3.8G     0  3.8G   0% /run/shm
+none            3.8G  120K  3.8G   1% /mnt/wslg/versions.txt
+none            3.8G  120K  3.8G   1% /mnt/wslg/doc
+C:\             320G  256G   64G  80% /mnt/c
+D:\             139G   42G   98G  31% /mnt/d
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           3.8G     0  3.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           765M   12K  765M   1% /run/user/1000
+
+=== free -h ===
+               total        used        free      shared  buff/cache   available
+Mem:           7.5Gi       510Mi       6.9Gi       4.2Mi       200Mi       7.0Gi
+Swap:          2.0Gi          0B       2.0Gi
