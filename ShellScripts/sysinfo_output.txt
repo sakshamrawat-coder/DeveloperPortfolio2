@@ -1,0 +1,13 @@
+Name: Saksham Rawat | Roll No: 2601010037 | Date: Sat Nov 28 07:51:11 UTC 2026
+------------------------------------------------------------------
+CPU Model: AMD Ryzen 5 4600H with Radeon Graphics
+CPU Cores: 12
+Total Memory: 7.5Gi | Used Memory: 508Mi
+
+Top 3 Processes by CPU Usage:
+    PID COMMAND         %CPU
+      1 systemd          0.0
+     90 systemd-udevd    0.0
+    131 networkd-dispat  0.0
+------------------------------------------------------------------
+Report generated successfully.
